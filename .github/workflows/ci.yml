@@ -27,9 +27,8 @@ jobs:
           python-version: "${{ matrix.python-version }}"
           working-directory: "${{ github.workspace }}"
           enable-cache: "auto"
-      - run: uv lock --config-file uv.toml --check
-      - run: uv sync --config-file uv.toml --frozen --all-groups
-      - run: uv audit --frozen
-      - run: uv run --frozen ruff check main.py tests
-      - run: uv run --frozen pytest -q
+      - uses: tsilva/.github/.github/actions/python-uv-checks@b0d42da40e2246758ef6fdc9e9d2f6ec043fcde0
+        with:
+          preflight-first: "true"
+          ruff-paths: main.py tests
       - run: uv build
