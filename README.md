@@ -26,7 +26,7 @@ If a separate process manages the tunnel, point it at the loopback server and
 start PopDesk with `uv run uvicorn main:app --host 127.0.0.1 --port 8000`.
 Set `WEBHOOK_AUTH_TOKEN` for the server. The separate tunnel owns its login.
 
-Dependency resolution keeps the seven-day release-age setting in `uv.toml` and
+Dependency resolution keeps the 24-hour release-age setting in `uv.toml` and
 the security constraints in `[tool.uv]` in `pyproject.toml`. The lock includes patched OpenTelemetry tracestate parsing. Keep both files with
 the committed `uv.lock` when updating dependencies.
 

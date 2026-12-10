@@ -1,2 +1,2 @@
 # Keep resolution policy project-local so workstation settings cannot leak into uv.lock.
-exclude-newer = "7 days"
+exclude-newer = "24 hours"
