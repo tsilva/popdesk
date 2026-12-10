@@ -27,7 +27,7 @@ jobs:
           python-version: "${{ matrix.python-version }}"
           working-directory: "${{ github.workspace }}"
           enable-cache: "auto"
-      - uses: tsilva/.github/.github/actions/python-uv-checks@b0d42da40e2246758ef6fdc9e9d2f6ec043fcde0
+      - uses: tsilva/.github/.github/actions/python-uv-checks@2317c4214dd7b572d669dd4bcdf747e919f5001d
         with:
           preflight-first: "true"
           ruff-paths: main.py tests
